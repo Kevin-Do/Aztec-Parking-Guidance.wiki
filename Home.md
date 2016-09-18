@@ -25,5 +25,7 @@ Make sure these commands run without any errors. If not, exit python interpretor
 Personally, I'm using the PyCharm Community Edition, feel free to use whatever you'd like.
 [PyCharm Download](https://www.jetbrains.com/pycharm/download/#section=windows/)
 
+Go to settings and link the miniconda python.exe for the project interpreter:
+![settings](http://i.imgur.com/VDoeM7j.png)
 
 Now that we're squared away, let's begin!
